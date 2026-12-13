@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bidmatchBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="bidmatchCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bidmatchBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <rect x="56" y="40" width="144" height="176" rx="12" fill="url(#bidmatchCard)"/>
+  <path d="M84 62 l4.5 9.5 10.5 1.5 -7.5 7 2 10.5 -9.5 -5 -9.5 5 2 -10.5 -7.5 -7 10.5 -1.5z" fill="#F59E0B"/>
+  <rect x="108" y="70" width="72" height="8" rx="4" fill="#94A3B8"/>
+  <path d="M76 112 l6 6 l11 -13" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="108" y="108" width="72" height="8" rx="4" fill="#94A3B8"/>
+  <path d="M76 146 l6 6 l11 -13" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="108" y="142" width="72" height="8" rx="4" fill="#94A3B8"/>
+  <path d="M78 174 l12 12 M90 174 l-12 12" stroke="#DC2626" stroke-width="5" stroke-linecap="round"/>
+  <rect x="108" y="176" width="52" height="8" rx="4" fill="#94A3B8"/>
+</svg>

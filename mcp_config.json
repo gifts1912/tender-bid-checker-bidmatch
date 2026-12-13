@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bidmatch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "tender-bid-checker-bidmatch-mcp@0.1.0",
+        "mcp"
+      ]
+    }
+  }
+}

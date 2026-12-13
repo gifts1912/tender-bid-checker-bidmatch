@@ -1,0 +1,87 @@
+{
+  "name": "bidmatch",
+  "displayName": "Tender Compliance & Bid Checker · BidMatch",
+  "displayNameShort": "Tender Checker · BidMatch",
+  "displayNameZh": "标书检查与投标文件响应核对 · BidMatch",
+  "displayNameMiniZh": "标书检查·BidMatch",
+  "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.",
+  "descriptionZh": "标书检查与投标文件响应核对：从招标文件抽出★号实质性条款、资格和评分项，在投标文件里逐条找到响应并标出页码或章节，提交前标出漏答、负偏离和废标风险，导出响应表；文件在本机解析。",
+  "capabilities": [
+    "Extract starred mandatory clauses, qualification items and scoring items from a tender",
+    "Locate the response to each requirement in your bid: page number in PDFs, section and paragraph in Word files",
+    "Flag missing responses and negative deviations before submission; quotes are checked word for word against the bid",
+    "Export a clause-by-clause response table and a high-risk list",
+    "Files are parsed and written on your computer; only the needed passages go to your model, with personal details masked"
+  ],
+  "capabilitiesZh": [
+    "从招标文件抽取★号实质性条款、资格项和评分项",
+    "在投标文件里逐条定位响应内容：PDF 标页码，Word 标章节和段落",
+    "提交前揪出漏答和负偏离，模型引用的原文逐字核对",
+    "导出逐条响应对照表和高风险项清单",
+    "文件在本机解析和生成；只把必要的片段交给你正在用的模型，个人信息先打码"
+  ],
+  "keywords": [
+    "标书检查",
+    "标书",
+    "投标文件",
+    "响应核对",
+    "废标项",
+    "响应表",
+    "招标文件",
+    "tender compliance",
+    "bid checker",
+    "tender",
+    "bid",
+    "bidding",
+    "tender document",
+    "bid compliance",
+    "rfp",
+    "proposal",
+    "procurement",
+    "deviation table",
+    "deepseek",
+    "mcp",
+    "bidmatch",
+    "投标",
+    "废标检查",
+    "偏离表",
+    "响应对照表"
+  ],
+  "coreTerms": [
+    "tender"
+  ],
+  "githubTopics": [
+    "tender",
+    "bid",
+    "bidding",
+    "rfp",
+    "procurement",
+    "proposal",
+    "compliance",
+    "document-review",
+    "pdf",
+    "docx",
+    "government-procurement",
+    "checklist",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/bidmatch.html",
+  "repository": "https://github.com/zhiyuanvision-lang/tender-bid-checker-bidmatch",
+  "packageNames": {
+    "harness": "dsh-tender-bid-checker-bidmatch",
+    "mcp": "tender-bid-checker-bidmatch-mcp"
+  },
+  "category": "productivity"
+}
