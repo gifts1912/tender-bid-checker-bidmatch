@@ -1,7 +1,7 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": [
-    "zhiyuanvision-lang"
+    "gifts1912"
   ],
   "name": "tender-bid-checker-bidmatch-mcp",
   "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally."

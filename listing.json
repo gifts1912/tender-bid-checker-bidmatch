@@ -78,7 +78,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/bidmatch.html",
-  "repository": "https://github.com/zhiyuanvision-lang/tender-bid-checker-bidmatch",
+  "repository": "https://github.com/gifts1912/tender-bid-checker-bidmatch",
   "packageNames": {
     "harness": "dsh-tender-bid-checker-bidmatch",
     "mcp": "tender-bid-checker-bidmatch-mcp"
