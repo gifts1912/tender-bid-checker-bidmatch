@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/bidmatch",
   "title": "Tender Compliance & Bid Checker · BidMatch",
-  "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring.",
-  "version": "0.1.4",
+  "description": "Tender compliance and bid checker: find your bid's response to every starred and scoring clause.",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/bidmatch.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "tender-bid-checker-bidmatch-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

@@ -6,6 +6,7 @@
   "displayNameMiniZh": "标书检查·BidMatch",
   "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.",
   "descriptionZh": "标书检查与投标文件响应核对：从招标文件抽出★号实质性条款、资格和评分项，在投标文件里逐条找到响应并标出页码或章节，提交前标出漏答、负偏离和废标风险，导出响应表；文件在本机解析。",
+  "githubDescription": "Tender compliance & bid checker plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 标书检查与投标文件响应核对插件：extract mandatory clauses and scoring items from a tender, find each response in your bid, flag omissions and deviations. Parsed locally.",
   "capabilities": [
     "Extract starred mandatory clauses, qualification items and scoring items from a tender",
     "Locate the response to each requirement in your bid: page number in PDFs, section and paragraph in Word files",
