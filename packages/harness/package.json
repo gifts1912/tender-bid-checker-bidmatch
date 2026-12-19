@@ -1,8 +1,13 @@
 {
   "name": "dsh-tender-bid-checker-bidmatch",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.",
   "homepage": "https://zhiyuanv.com/bidmatch.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/tender-bid-checker-bidmatch.git",
+    "directory": "packages/harness"
+  },
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
   "license": "MIT",
   "keywords": [
