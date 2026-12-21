@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/bidmatch",
   "title": "Tender Compliance & Bid Checker · BidMatch",
   "description": "Tender compliance and bid checker: find your bid's response to every starred and scoring clause.",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "websiteUrl": "https://zhiyuanv.com/bidmatch.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "tender-bid-checker-bidmatch-mcp",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "transport": {
         "type": "stdio"
       },
