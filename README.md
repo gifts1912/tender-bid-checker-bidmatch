@@ -1,10 +1,10 @@
 # Tender Compliance & Bid Checker · BidMatch
 
-Tender compliance and bid checker: extract starred mandatory clauses, qualification and scoring items from a tender, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.
+Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.
 
 ## Features
 
-- Extract starred mandatory clauses, qualification items and scoring items from a tender
+- Extract starred mandatory clauses, qualification items and scoring items from a Chinese-language tender (PDF or Word)
 - Locate the response to each requirement in your bid: page number in PDFs, section and paragraph in Word files
 - Flag missing responses and negative deviations before submission; quotes are checked word for word against the bid
 - Export a clause-by-clause response table and a high-risk list
@@ -16,13 +16,13 @@ Tender compliance and bid checker: extract starred mandatory clauses, qualificat
 
 ## 能做什么
 
-- **抽要求**：从招标文件抽出★号实质性条款、资格项、符合性要求、评分项（带分值）、采购需求 / 技术参数 / 商务要求章节里逐条编号的参数（如“容量不小于20TB”，即使没有★▲），以及其他“必须 / 应当 / 不得 / 否则投标无效”条款，并标明每条在招标文件里的出处。
+- **抽要求**：从招标文件抽出★号实质性条款、资格项、符合性要求、评分项（带分值）、采购需求 / 技术参数 / 商务要求章节里逐条编号的参数（如“容量不小于20TB”，即使没有★▲；一格里写了几十条参数的逐条拆开），以及其他“必须 / 应当 / 不得 / 否则投标无效”条款，并标明每条在招标文件里的出处。★▲※#这些标记的含义先看招标文件自己的说明，例如浙江常用▲标实质性条款。
 - **定位响应**：每条要求在投标文件里找出最多 3 段候选内容。PDF 标页码；Word 文件本身没有页码（页码要等 Word 排版后才有），所以标“章节标题 + 第 N 段”，表格标“表 t 第 r 行”。
 - **判断与核对**：由你正在用的模型判断每条是已响应、正偏离、负偏离、漏答还是无法判断，并引用投标文件原文。BidMatch 在投标文件里逐字查找引用：找不到的、抄自招标文件的、判了已响应却没有引用的，都会退回（标为“证据不符”）。
 - **不经模型的检查**（依据财政部令第 87 号第五十九条、第六十三条）：报价是否超过预算或最高限价；报价大写与小写、前后是否一致；投标保证金；投标函、授权委托书等签字盖章页；投标有效期；“运费另计”之类的附加条件用语。
 - **导出**：一个 .xlsx，含响应对照表、高风险清单、确定性检查、说明四张表。写出后会回读核对。打印时横向 A4、按页宽缩放，每页重复表头并带页码。
 
-支持 .pdf（要有文字层）、.docx、.txt、.md。扫描件会被拒绝，并提示先 OCR（WPS、Acrobat 的“文字识别”）；投标文件里个别页是图片时，会在高风险清单里点名那一页。旧版 .doc / .wps 请先另存为 .docx。
+支持 .pdf（要有文字层）、.docx、.doc、.txt、.md。扫描件会被拒绝，并提示先 OCR（WPS、Acrobat 的“文字识别”）；投标文件里个别页是图片时，会在高风险清单里点名那一页。旧版 .doc 也能直接读，但读不到自动编号（写在编号里的★也看不见），重要项目请另存为 .docx 再核对；加密或损坏的 .doc 会被拒绝，并提示另存为 .docx。
 
 ## 隐私
 
@@ -53,7 +53,7 @@ bidmatch demo                                                      # 用虚构�
 
 - 要求靠规则抽取，格式不规范的招标文件可能漏条或分错类；请对照招标文件的“实质性要求”“资格要求”“评分办法”章节复核。
 - 分包项目的报价检查只能提示多个金额，需人工按包号对应。
-- PDF 表格按文字间距切列，复杂表格可能被拆成段落。
+- PDF 里有框线的表格按格子读，跨页的行会接上；没有框线的表格按文字间距切列，复杂的可能被拆成段落。
 - 不写标书，不做报价，不保证不会废标。
 
 ## Install

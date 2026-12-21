@@ -2,24 +2,33 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Requirements are no longer lost: the 400-item and 600-character limits are gone, ruled PDF tables are read cell by cell and rows split across pages are joined, and a cell holding many numbered parameters becomes one item each. On eight real tenders, all 168 starred clauses are found (116 before).
+- ★ ▲ ※ # marks mean what the tender says they mean (in some provinces ▲ is the mandatory mark), and a mark on a lead-in line also covers the items under it.
+- Word files: automatic numbering (including a ★ inside the numbering), merged cells, text boxes, checkboxes and content controls are read. Old .doc files and .docx files saved as .doc now open too.
+- Fewer false alarms: tender wording copied into the bid is not taken for an added condition, "万元" table headers and per-lot ceilings and bonds are read correctly, and duties of the buyer or the evaluation committee are not listed as yours.
+- The panel shows what to do next, with a sentence to copy for the assistant, and updates by itself when the assistant submits verdicts. Mandatory and qualification items are judged first.
+- The English panel is English throughout; only text quoted from your documents stays Chinese.
+- New file pickers, clearer errors, long lists shown 100 at a time, and better contrast in dark mode. Review times are shown in local time.
+- .txt files saved as GBK by Windows Notepad can be read.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-19)
 
