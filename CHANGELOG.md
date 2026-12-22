@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.12 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.1.11 (2026-12-22)
 
 - Free use no longer runs out: listing every requirement and the deterministic checks are unlimited, and 10 requirements of each tender are checked free, mandatory (★) clauses first. Checking the others needs Pro. The export is always free: in a partial check, unchecked rows say “未核对（不代表没问题）” and the file name ends in “-部分核对”. The page and every tool say how many requirements were not checked.
