@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.20 (2026-12-24)
+
+- Scanned and image pages are now read. Pages of a PDF with no readable text (scanned certificates and sealed pages, and pages where a trading platform turned the Chinese characters into drawings) are recognised on your computer and then checked like any other page; tables with ruled lines keep their cells. A bid that was refused as “a scan” before is now checked. The recognition parts (about 36 MB) are downloaded once, the first time they are needed; your files are never uploaded. The page shows which page is being read; a 78-page scanned bid takes about a minute.
+- Pages read this way are named in the result, because a character can be read wrong: check conclusions that rest on them against the original. Photos and handwriting that still cannot be read are named page by page as before.
+- Red seals are found by shape on every page that is drawn or scanned, and the text on a seal is no longer mixed into the page text.
+
 ## 0.1.19 (2026-12-24)
 
 - Without Pro, a starred heading that has only a name no longer takes one of the 3 free checks; they go to clauses with content.
