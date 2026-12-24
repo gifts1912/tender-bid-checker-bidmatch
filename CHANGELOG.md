@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.17 (2026-12-24)
+
+- The panel judges by itself. After you click Check, BidMatch sends each batch of requirements and candidate passages to the model you already have (DeepSeek Harness's own model, the editor's model in VS Code, or a signed-in Claude Code, Codex or Cursor command line) and shows the verdicts as they arrive. You no longer copy a sentence into the chat. Every quote is still checked word for word; a made-up quote is sent back once and then flagged. You can stop at any time and continue later.
+- Fewer things that are not requirements. Procedural clauses of the tender (how to submit, opening and evaluation procedure, complaints) are listed apart as "procedural clauses" and are not checked one by one; duties of the evaluation committee, price formulas, sample wording of bid forms and bare section titles are no longer listed. The exported file has a sheet for the procedural clauses.
+- More real requirements found: service and technical requirements written as plain sentences or bullet points, rows of qualification and conformity review tables, signature and seal rules, and documents the tender says you must include.
+- Numbers are compared by code. When a requirement says "not less than 256 GB" and the quoted passage says 128 GB, the item is flagged even if the model called it met; units are converted (36 months meets 3 years).
+- Three new checks without a model: itemised price arithmetic (quantity × unit price = amount, rows add up to the total), required documents named in the tender's bid forms (bid letter, power of attorney, declarations) that the bid does not mention, and negotiation or quotation prices against the ceiling.
+- The model reviews the list of requirements before judging: it adds requirements the rules missed, moves procedural boilerplate to the procedural clauses (nothing is deleted) and brings back real requirements that were filed there. Starred clauses, qualification items and scoring items are never moved by the model.
+- Two passes, and the worse verdict wins. Items judged missing are searched again in more passages; items judged met are checked again with a fault-finding eye. A form that was left unfilled no longer counts as an answer, and "not applicable" to a conditional requirement is no longer a negative deviation.
+- More checks without a model: the project number, project name and buyer written in the bid against the tender (text left over from another project), red seal images in a PDF, a validity period pledged by reference to the tender, budgets given in a table column or as a "control amount". Amounts are no longer cut in the middle of a number, and document numbers are no longer read as money.
+- A bid whose pages are mostly images but still has a few thousand readable characters is checked instead of refused; the unreadable pages are named, and items judged missing say that the answer may be on those pages.
+- Candidate passages are longer and there are more of them, so the response column of a long deviation-table row is no longer cut off.
+- Without Pro, 3 requirements of each tender are checked free (10 before), the most important first: mandatory ★ clauses, then clauses whose breach makes the bid invalid, qualification items, conformity items, scoring items by points. Listing every requirement, all checks without a model and the export stay free.
+- Price: ¥39.9 for one year in mainland China (one payment, no automatic renewal) or $9.9 for one year elsewhere. Earlier lifetime purchases stay valid.
+
 ## 0.1.16 (2026-12-23)
 
 - Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
