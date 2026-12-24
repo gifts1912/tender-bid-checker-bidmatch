@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.18 (2026-12-24)
+
+- Without Pro, the 3 free checks can only be used on the 3 most important requirements, also when you confirm a verdict by hand. The page lists those three first and marks them “Free check”; the others are marked “Pro”.
+
 ## 0.1.17 (2026-12-24)
 
 - The panel judges by itself. After you click Check, BidMatch sends each batch of requirements and candidate passages to the model you already have (DeepSeek Harness's own model, the editor's model in VS Code, or a signed-in Claude Code, Codex or Cursor command line) and shows the verdicts as they arrive. You no longer copy a sentence into the chat. Every quote is still checked word for word; a made-up quote is sent back once and then flagged. You can stop at any time and continue later.
