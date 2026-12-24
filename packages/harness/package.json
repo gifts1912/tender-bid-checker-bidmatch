@@ -1,6 +1,6 @@
 {
   "name": "dsh-tender-bid-checker-bidmatch",
-  "version": "0.1.18",
+  "version": "0.1.19",
   "description": "Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.",
   "homepage": "https://zhiyuanv.com/bidmatch.html",
   "repository": {

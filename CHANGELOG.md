@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.19 (2026-12-24)
+
+- Without Pro, a starred heading that has only a name no longer takes one of the 3 free checks; they go to clauses with content.
+- The “Free check” mark is readable in dark mode, and the confirm button of the other requirements says that it needs Pro.
+- When a step needs Pro, the status line says so plainly instead of “did not work”.
+
+
 ## 0.1.18 (2026-12-24)
 
 - Without Pro, the 3 free checks can only be used on the 3 most important requirements, also when you confirm a verdict by hand. The page lists those three first and marks them “Free check”; the others are marked “Pro”.
