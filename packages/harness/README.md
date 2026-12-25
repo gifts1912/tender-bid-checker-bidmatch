@@ -10,3 +10,5 @@ Check a bid against its Chinese-language tender clause by clause inside DeepSeek
 Files are parsed and written on your computer; only the requirements and candidate passages go to your model, with phone numbers, ID numbers, e-mail addresses, account numbers and names masked. OCR scanned PDFs first. Results are a reference and need human review.
 
 https://zhiyuanv.com/bidmatch.html
+
+To open it without a file, click “+” in the right sidebar and pick the **BidMatch** card.
