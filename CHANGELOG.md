@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.21 (2026-12-24)
+
+- In DeepSeek Harness, when a conversation reaches the paid step, the payment page now opens beside the chat on that same piece of work, and the answer ends with the price and a link to it. Before, the answer only named a command to run.
+- When the free requirements are checked, and next to a partly checked table, the answer ends with a link to check the rest; after paying, the review goes on from there.
 
 ## 0.1.20 (2026-12-24)
 
