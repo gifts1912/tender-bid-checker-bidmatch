@@ -2,6 +2,8 @@
 
 Tender compliance and bid checker: parse RFP and tender documents (PDF, Word) for mandatory starred clauses and scoring items, verify your bidding proposal with page refs, and export a deviation table locally.
 
+![BidMatch Live UI Demo](https://www.zhiyuanv.com/gifs/demo-bidmatch-en.gif)
+
 ## Features
 
 - Extract starred mandatory clauses, qualification items and scoring items from a Chinese-language tender (PDF or Word)
@@ -13,6 +15,8 @@ Tender compliance and bid checker: parse RFP and tender documents (PDF, Word) fo
 # 标书检查与投标文件响应核对 · BidMatch
 
 投标前，按招标文件逐条核对投标文件：哪些★号条款、资格项、评分项已经响应，哪些漏答或负偏离，哪些情形可能导致投标无效。结论仅供参考，需人工复核。
+
+![标书检查·BidMatch 真实界面演示](https://www.zhiyuanv.com/gifs/demo-bidmatch-zh.gif)
 
 ## 能做什么
 
