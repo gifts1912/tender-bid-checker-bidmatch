@@ -1,6 +1,6 @@
 # Tender Compliance & Bid Checker · BidMatch
 
-Tender compliance and bid checker for Chinese-language tenders: extract starred mandatory clauses, qualification and scoring items, find each response in your bid with page or section refs, and flag omissions and deviations. Parsed locally.
+Tender compliance and bid checker: parse RFP and tender documents (PDF, Word) for mandatory starred clauses and scoring items, verify your bidding proposal with page refs, and export a deviation table locally.
 
 ## Documentation
 
