@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "tender-bid-checker-bidmatch-mcp@0.1.29",
+        "tender-bid-checker-bidmatch-mcp@0.1.31",
         "mcp"
       ]
     }
